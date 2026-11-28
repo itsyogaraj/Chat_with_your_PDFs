@@ -1,0 +1,20 @@
+2026-11-21 11:16:57 | INFO    | rag.ingestion.ingest_pipeline | Scan of C:\Users\sandh\OneDrive\Desktop\pdf_rag_app\data\pdfs: 1 new, 0 changed, 0 deleted, 0 unchanged
+2026-11-21 11:17:14 | INFO    | rag.ingestion.ingest_pipeline | Indexed PDF_RAG_Project_Documentation.pdf: 36 chunks
+2026-11-21 11:17:14 | INFO    | rag.ingestion.ingest_pipeline | Ingestion finished. New: 1 · Changed: 0 · Removed: 0 · Unchanged: 0 | Chunks added: 36 · Time: 17.4s
+2026-11-21 11:17:40 | INFO    | rag.retrieval.retriever | Retrieved 4 chunk(s) in 2.11s (scores: 0.62, 0.61, 0.61, 0.61)
+2026-11-21 11:17:44 | ERROR   | rag.ui.chat_view | Answering failed: Ollama error with model 'llama3.1:8b': model 'llama3.1:8b' not found
+2026-11-21 11:18:24 | INFO    | rag.ingestion.ingest_pipeline | Scan of C:\Users\sandh\OneDrive\Desktop\pdf_rag_app\data\pdfs: 1 new, 0 changed, 1 deleted, 0 unchanged
+2026-11-21 11:18:35 | INFO    | rag.ingestion.ingest_pipeline | Indexed PDF_RAG_Project_Guide.pdf: 28 chunks
+2026-11-21 11:18:35 | INFO    | rag.ingestion.ingest_pipeline | Ingestion finished. New: 1 · Changed: 0 · Removed: 1 · Unchanged: 0 | Chunks added: 28 · Time: 11.2s
+2026-11-21 11:18:44 | INFO    | rag.retrieval.retriever | Retrieved 4 chunk(s) in 2.11s (scores: 0.66, 0.62, 0.59, 0.59)
+2026-11-21 11:18:46 | ERROR   | rag.ui.chat_view | Answering failed: Ollama error with model 'llama3.1:8b': model 'llama3.1:8b' not found
+2026-11-21 11:20:09 | INFO    | rag.ingestion.ingest_pipeline | Scan of C:\Users\sandh\OneDrive\Desktop\pdf_rag_app\data\pdfs: 0 new, 0 changed, 0 deleted, 1 unchanged
+2026-11-21 11:20:09 | INFO    | rag.ingestion.ingest_pipeline | Ingestion finished. New: 0 · Changed: 0 · Removed: 0 · Unchanged: 1 | Chunks added: 0 · Time: 0.0s
+2026-11-21 11:21:03 | INFO    | rag.retrieval.retriever | Retrieved 9 chunk(s) in 2.09s (scores: 0.54, 0.51, 0.50, 0.47, 0.47, 0.47, 0.47, 0.46, 0.46)
+2026-11-21 11:21:05 | ERROR   | rag.ui.chat_view | Answering failed: Ollama error with model 'llama3.1:8b': model 'llama3.1:8b' not found
+2026-11-21 11:22:39 | INFO    | rag.retrieval.retriever | Retrieved 9 chunk(s) in 2.09s (scores: 0.54, 0.51, 0.50, 0.47, 0.47, 0.47, 0.47, 0.46, 0.46)
+2026-11-21 11:22:41 | ERROR   | rag.ui.chat_view | Answering failed: Ollama error with model 'llama3.1:8b': model 'llama3.1:8b' not found
+2026-11-21 11:43:07 | INFO    | rag.retrieval.retriever | Retrieved 4 chunk(s) in 2.65s (scores: 0.51, 0.48, 0.47, 0.46)
+2026-11-21 11:46:05 | INFO    | rag.retrieval.retriever | Retrieved 4 chunk(s) in 2.17s (scores: 0.64, 0.61, 0.60, 0.59)
+2026-11-21 12:10:52 | INFO    | rag.memory.chat_history | Condensed question: 'how its working ' -> 'How does the Large Language Model (LLM) work?'
+2026-11-21 12:10:55 | INFO    | rag.retrieval.retriever | Retrieved 4 chunk(s) in 2.92s (scores: 0.71, 0.67, 0.67, 0.66)

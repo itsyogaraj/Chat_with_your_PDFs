@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "embed_model": "nomic-embed-text",
+  "pdf_dir": "C:\\Users\\sandh\\OneDrive\\Desktop\\pdf_rag_app\\data\\pdfs",
+  "files": {
+    "PDF_RAG_Project_Guide.pdf": {
+      "hash": "6fc350f3d23148507bbca3241f46ee8ee6004afd46b7ca024c1542aab316cfcc",
+      "chunks": 28,
+      "indexed_at": "2026-11-21T05:48:35+00:00"
+    }
+  }
+}
